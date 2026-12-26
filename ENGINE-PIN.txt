@@ -7,4 +7,4 @@ commit  b0943054008f0478810d93b3a8f67b5e232be9af
 # the branch is checked out beside the clone, in DXEngine-<branch>/.
 port    xbox360          xbox360          cfc8ef9582d819f1819b48f124473e7eaab186ea
 port    android          android          ad57093de64d77fdda39c6814f9296398b8e4659
-port    quest            quest            a6c8d16f64fcf6ce35c2438cd6ea500fd5fb454e
+port    quest            quest            a335240e1e0f191162b6e40a12bdfb469b2a1983
