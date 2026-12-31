@@ -8,4 +8,4 @@ port    windows-x86_64   d45245ea609d7f743544d78932c6f9fa760ab11c
 port    xbox360          c56a2acf54ab5c089a8515faeed759b2b8aad7d4
 port    android          c10c2ff42f2752ae18162d829818a3b59284e40e
 port    portmaster       efe54268fabf9b9a38a2fd72a6dcaab1ac3151ca
-port    quest            a8450df4833cef995992f52bc50492e82db12f66
+port    quest            7a72eb325dc5e3afc8890accdb1ad69ac24e7559
